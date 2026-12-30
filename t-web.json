@@ -1,0 +1,1 @@
+{"client_id":"https://nelill.github.io/buffa-client/t-web.json","client_name":"Pilotage Buffa","client_uri":"https://budget.tail8f537f.ts.net","redirect_uris":["https://budget.tail8f537f.ts.net/auth/callback"],"grant_types":["authorization_code","refresh_token"],"response_types":["code"],"token_endpoint_auth_method":"none","application_type":"web"}
